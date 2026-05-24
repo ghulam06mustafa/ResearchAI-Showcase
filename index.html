@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+
+        ResearchAI | AI Powered Research Assistant
+
+    </title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+<script>
+
+    // =====================================
+    // CHECK LOGIN
+    // =====================================
+
+    const token =
+        localStorage.getItem("token");
+
+
+    // =====================================
+    // REDIRECT TO DASHBOARD
+    // =====================================
+
+    if(token){
+
+        window.location.href =
+            "dashboards/student.html";
+
+    }
+
+</script>
+<body>
+
+    <!-- ====================================
+         NAVBAR
+    ===================================== -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            ResearchAI
+
+        </div>
+
+        <div class="nav-links">
+
+            <a href="login.html">
+
+                Login
+
+            </a>
+
+            <a href="register.html"
+               class="btn-register">
+
+                Get Started
+
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ====================================
+         HERO SECTION
+    ===================================== -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="hero-badge">
+
+                AI Powered Research Platform
+
+            </div>
+
+            <h1>
+
+                Smart Research
+                Starts With AI
+
+            </h1>
+
+            <p>
+
+                ResearchAI helps students and researchers
+                discover papers, analyze research gaps,
+                generate innovative topics, and create
+                professional research proposals using AI.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="register.html"
+                   class="btn-primary">
+
+                    Start Research
+
+                </a>
+
+                <a href="login.html"
+                   class="btn-secondary">
+
+                    Login
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ====================================
+         FEATURES
+    ===================================== -->
+
+    <section class="features">
+
+        <!-- FEATURE 1 -->
+
+        <div class="feature-card">
+
+            <h3>
+
+                AI Paper Analysis
+
+            </h3>
+
+            <p>
+
+                Analyze research papers and identify
+                research problems, limitations,
+                and future opportunities.
+
+            </p>
+
+        </div>
+
+
+        <!-- FEATURE 2 -->
+
+        <div class="feature-card">
+
+            <h3>
+
+                Research Gap Detection
+
+            </h3>
+
+            <p>
+
+                Discover hidden research gaps and
+                generate innovative MS and PhD
+                level research topics.
+
+            </p>
+
+        </div>
+
+
+        <!-- FEATURE 3 -->
+
+        <div class="feature-card">
+
+            <h3>
+
+                Proposal Generation
+
+            </h3>
+
+            <p>
+
+                Generate professional research
+                proposals including abstract,
+                objectives and methodology.
+
+            </p>
+
+        </div>
+
+
+        <!-- FEATURE 4 -->
+
+        <div class="feature-card">
+
+            <h3>
+
+                Complete AI Workflow
+
+            </h3>
+
+            <p>
+
+                Complete research workflow from
+                paper discovery to proposal
+                generation in one platform.
+
+            </p>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>
